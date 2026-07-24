@@ -1,0 +1,21 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+const double pi=3.14159;
+int n,lp;
+double sum,x,y,tmp;
+
+signed main(){
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++){
+        scanf("%lf %lf",&x,&y);
+        tmp=pi*(x*x+y*y)/100.0;
+        lp=(int)tmp;
+        if(lp<tmp){
+            lp++;
+        }
+        printf("Property %d: This property will begin eroding in year %d.\n",i,lp);
+    }
+    printf("END OF OUTPUT.");
+    return 0;
+}

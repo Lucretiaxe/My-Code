@@ -1,0 +1,36 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+//pop, no, zip, zotz, tzec, xul, yoxkin, mol, chen, yax, zac, ceh, mac, kankin, muan, pax, koyab, cumhu
+const string s1[19]={"pop","no","zip","zotz","tzec","xul","yoxkin","mol","chen","yax","zac","ceh","mac","kankin","muan","pax","koyab","cumhu","uayet"};
+//imix, ik, akbal, kan, chicchan, cimi, manik, lamat, muluk, ok, chuen, eb, ben, ix, mem, cib, caban, eznab, canac, ahau
+const string s2[20]={"imix","ik","akbal","kan","chicchan","cimi","manik","lamat","muluk","ok","chuen","eb","ben","ix","mem","cib","caban","eznab","canac","ahau"};
+
+inline void proa(){
+    string m;
+    char c;
+    int d,y,mm,sum;
+    int nd,ny,nm,t;
+    // scanf("%d. %s %d",&d,m,&y);//注意scanf不能读取string类型变量，应用cin
+    cin>>d>>c>>m>>y;
+    for(mm=0;mm<19;mm++){
+        if(s1[mm]==m){
+            break;
+        }
+    }
+    sum=y*365+mm*20+d;
+    ny=sum/260;
+    t=sum%260;
+    // printf("%d %s %d\n",t%13+1,s2[t%20],ny);
+    cout<<t%13+1<<" "<<s2[t%20]<<" "<<ny<<endl;
+}
+
+signed main(){
+    int n;
+    scanf("%d",&n);
+    printf("%d\n",n);
+    while(n--){
+        proa();
+    }
+    return 0;
+}
